@@ -1,0 +1,17 @@
+# 秘密情報
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Go
+/bin/
+*.test
+*.out
+coverage.*
+
+# エディタ・OS
+.idea/
+.vscode/
+.DS_Store
